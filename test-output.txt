@@ -1,0 +1,110 @@
+=== PHP ===
+PHP 8.5.9 (cli) (built: Jul 28 2026 13:21:17) (NTS Visual C++ 2022 x64)
+Copyright (c) The PHP Group
+Built by The PHP Group
+Zend Engine v4.5.9, Copyright (c) Zend Technologies
+    with Zend OPcache v8.5.9, Copyright (c), by Zend Technologies
+=== config:clear ===
+
+   INFO  Configuration cache cleared successfully.  
+
+=== tests ===
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Unit\ExampleTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthat true is true[39m
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AuthenticationTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma student can log in with the right password[39m[90m                                                                [39m [90m3.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlogging in returns the student to the page they wanted[39m[90m                                                      [39m [90m0.04s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma wrong password is rejected and keeps the email[39m[90m                                                            [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlogin requires an email and password[39m[90m                                                                        [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma student can log out[39m[90m                                                                                       [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90msigned in students are sent away from the login page[39m[90m                                                        [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe navbar shows the student and a log out button once signed in[39m[90m                                            [39m [90m2.16s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\BrowseNotesTest[39m
+  [32;1m✓[39;22m[90m [39m[90mshows an empty state when no notes have been shared[39m[90m                                                         [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlists notes from the database with their course and uploader[39m[90m                                                [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90msearches by note title[39m[90m                                                                                      [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90msearches by course code[39m[90m                                                                                     [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfilters by subject[39m[90m                                                                                          [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcombines search and subject filters[39m[90m                                                                         [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90msorts newest first by default and oldest first on request[39m[90m                                                   [39m [90m0.06s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unknown sort falls back to newest[39m[90m                                                                        [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mshows a no matches state with a way to clear filters[39m[90m                                                        [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90msearch treats wildcard characters literally[39m[90m                                                                 [39m [90m0.03s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ExampleTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe application returns a successful response[39m[90m                                                               [39m [90m1.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe login page returns a successful response[39m[90m                                                                [39m [90m0.99s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\GuestAccessTest[39m
+  [32;1m✓[39;22m[90m [39m[90mguests are sent to log in with data set "browse"[39m[90m                                                            [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests are sent to log in with data set "upload form"[39m[90m                                                       [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests are sent to log in with data set "detail"[39m[90m                                                            [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests are sent to log in with data set "preview"[39m[90m                                                           [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests are sent to log in with data set "download"[39m[90m                                                          [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests cannot upload[39m[90m                                                                                        [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguests cannot log out[39m[90m                                                                                       [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe landing login and register pages stay public[39m[90m                                                            [39m [90m0.70s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\LandingPageTest[39m
+  [32;1m✓[39;22m[90m [39m[90mrenders hero with explore and login actions[39m[90m                                                                 [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mshows an empty state when no notes have been shared[39m[90m                                                         [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpreviews the three most recent notes with subject course and format[39m[90m                                         [39m [90m0.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90mkeeps detailed resource metadata off the landing page[39m[90m                                                       [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexplore notes button leads guests to login[39m[90m                                                                  [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexplore notes button leads signed in students to the library[39m[90m                                                [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrenders the three how it works steps[39m[90m                                                                        [39m [90m0.02s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\LoginPageTest[39m
+  [32;1m✓[39;22m[90m [39m[90mrenders labelled email and password fields with autocomplete[39m[90m                                                [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mposts to the login route with an enabled submit button[39m[90m                                                      [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlinks to registration but not password recovery[39m[90m                                                             [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrenders server validation errors inline[39m[90m                                                                     [39m [90m0.06s[39m  
+  [32;1m✓[39;22m[90m [39m[90mkeeps the previously entered email[39m[90m                                                                          [39m [90m0.02s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NoteDetailAndDownloadTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe detail page shows the note and who shared it[39m[90m                                                            [39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pdf is previewed in a frame[39m[90m                                                                               [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90man image is previewed as an image[39m[90m                                                                           [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma word document has no preview but can be downloaded[39m[90m                                                        [39m [90m0.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe preview streams the file inline[39m[90m                                                                         [39m [90m0.08s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma classmate can download the original file[39m[90m                                                                  [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma missing file returns not found[39m[90m                                                                            [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unknown note returns not found[39m[90m                                                                           [39m [90m0.04s[39m  
+  [32;1m✓[39;22m[90m [39m[90muploaded files have no public url[39m[90m                                                                           [39m [90m0.02s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\RegistrationTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe registration page renders for guests[39m[90m                                                                    [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma student can register and is signed in[39m[90m                                                                     [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mprogram and year level are optional[39m[90m                                                                         [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mregistration rejects invalid input[39m[90m                                                                          [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90msigned in students are sent away from the registration page[39m[90m                                                 [39m [90m0.02s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ResourceUploadTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe upload form lists courses kinds and allowed files[39m[90m                                                       [39m [90m0.73s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma student can upload a note[39m[90m                                                                                 [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe confirmation is shown on the new note[39m[90m                                                                   [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery field is required[39m[90m                                                                                     [39m [90m0.06s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe course must exist[39m[90m                                                                                       [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe kind must be one of the offered kinds[39m[90m                                                                   [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdisallowed file types are rejected[39m[90m                                                                          [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma disallowed file renamed to pdf is rejected[39m[90m                                                                [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfiles over the size limit are rejected[39m[90m                                                                      [39m [90m0.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mvalidation errors are shown on the form with the input kept[39m[90m                                                 [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma failed database save removes the stored file[39m[90m                                                              [39m [90m0.65s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SettingsPageTest[39m
+  [32;1m✓[39;22m[90m [39m[90mrenders sample profile with preview notice[39m[90m                                                                  [39m [90m1.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrenders profile appearance and study preference sections[39m[90m                                                    [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpreselects sample year level sorting and preferred subjects[39m[90m                                                 [39m [90m0.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstarts with save and cancel disabled[39m[90m                                                                        [39m [90m0.03s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\TwoStudentFlowTest[39m
+  [32;1m✓[39;22m[90m [39m[90mone student shares a note and another downloads it[39m[90m                                                          [39m [90m0.17s[39m  
+
+  [90mTests:[39m    [32;1m70 passed[39;22m[90m (278 assertions)[39m
+  [90mDuration:[39m [39m16.17s[39m
+
+=== finished === 
